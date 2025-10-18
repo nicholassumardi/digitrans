@@ -1,0 +1,649 @@
+<style>
+    @media  screen and (max-width: 1100px) {
+        .widget-content {
+            font-family: 'Lato', sans-serif;
+            overflow: visible;
+            width: 200%;
+        }
+        body .div th:nth-child(2),
+        body .div th:nth-child(3) {
+            border-top: 2px solid rgba(0, 0, 0, 0.1)
+        }
+
+        body .div th:nth-child(2),
+        body .div td:nth-child(2) {
+            position: sticky;
+            left: 50px;
+            background-color: #fff;
+            width: 200px;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+
+        }
+
+        body .div th:nth-child(3),
+        body .div td:nth-child(3) {
+            position: sticky;
+            left: 250px;
+            background-color: #fff;
+            width: 200px;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+        }
+
+    }
+
+    body {
+
+        font-family: 'Lato', sans-serif;
+        overflow: visible;
+        width: 300%;
+    }
+
+    th {
+        font-size: 12px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+
+    .div th:nth-child(2),
+    .div th:nth-child(3) {
+        border-top: 2px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .div th:nth-child(2),
+    .div td:nth-child(2) {
+        position: sticky;
+        left: 250px;
+        background-color: #fff;
+        width: 200px;
+
+        border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+
+    }
+
+    .div th:nth-child(3),
+    .div td:nth-child(3) {
+        position: sticky;
+        left: 450px;
+        background-color: #fff;
+        width: 200px;
+
+        border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    }
+</style>
+
+
+<div id="content" class="main-content">
+    <div class="layout-px-spacing">
+        <div class="row layout-top-spacing" id="cancel-row">
+            <div class="col-xl-12 col-lg-12 col-sm-12 layout-spacing">
+                <div class="widget-content widget-content-area">
+                    <div class="col-md-12" id="no-print">
+                        <div class="row mb-5">
+                            <div class="col-md-12 text-right">
+                                <a href="http://127.0.0.1:8000/report/recap" class="btn btn-info"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="feather feather-arrow-left">
+                                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                                        <polyline points="12 19 5 12 12 5"></polyline>
+                                    </svg>&nbsp;Kembali</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="invoice-header-section">
+                        <div class="invoice-container">
+                            <div id="ct">
+                                <div class="invoice-0001">
+                                    <div class="content-section animated animatedFadeInUp fadeInUp">
+                                        <div class="row inv--detail-section mb-4">
+                                            <div class="col-md-6 col-xs-6 col-sm-6">
+
+                                                
+
+
+                                            </div>
+                                        </div>
+
+                                        <div class="row inv--product-table-section">
+                                            <div class="col-md-12">
+
+                                                <table cellpadding="0" cellspacing="0" width="100%">
+                                                    <tr>
+                                                        <td style="text-align:start;" colspan="2">
+                                                            <img src="http://127.0.0.1:8000/website/logo.jpeg"
+                                                                style="max-width:300px;" alt="Logo">
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td width="50%">
+                                                            <table cellpadding="0" cellspacing="0" width="100%">
+
+                                                    </tr>
+                                                    <tr>
+                                                        <td colspan="2" style="text-align: justify;" class="div">
+
+                                                            <table border="1" cellpadding="12" cellspacing="0"
+                                                                style="font-size:13px; " class="table table-bordered">
+                                                                <thead>
+                                                                    <tr style="text-align:center;margin-right: 100px;">
+                                                                        <th>
+                                                                            <center>No</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>No Order Muat</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Tgl Order Muat</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Tgl Deadline</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Sisa Hari</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Vendor</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Muat</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Tujuan</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Harga(PLT)</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Harga(Vendor)</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Plat Nomer</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Sopir</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Gudang Tujuan</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Nomer Surat Jalan</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Tanggal Terima(Vendor)</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Total Hari Vendor</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Tanggal Terima(Legalisir)
+                                                                            </center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>Berat</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>DOS</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>DOS PECAH</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TANGGAL TERIMA(TTBR)</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TOTAL HARI TTBR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>NO. INVOICE</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TGL INVOICE</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>SISA HARI BAYAR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>NOMINAL TAGIHAN</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TERBAYAR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>STATUS BAYAR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TGL BAYAR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>BIAYA VENDOR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>NO. INVOICE VENDOR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>STATUS BAYAR VENDOR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TANGGAL BAYAR</center>
+                                                                        </th>
+                                                                        <th>
+                                                                            <center>TANGGAL INV MASUK</center>
+                                                                        </th>
+                                                                        
+                                                                </thead>
+                                                                <tbody>
+                                                                                                                                        
+                                                                                                                                        <tr>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                1
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                DIGI/XPD/DO/22/09/0001
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                01 Sep 2022
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                08 Sep 2022
+                                                                            </center>
+                                                                        </td>
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                0
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                LENTERA EXPRESS BHUANA, PT
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KOTA SURABAYA
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KOTA YOGYAKARTA
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                162
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                126.72
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                S 8971 UH
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                NARKO
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KARUNIA MANDIRI
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="bg-success">
+                                                                            <center>
+                                                                                <b style="color:black;"> DIBA-2208-000652
+                                                                                </b>
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                                                                                                07 Sep 2022
+                                                                                                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="bg-success">
+                                                                            <center>
+                                                                                <b style="color:black;">
+                                                                                    6</b>
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                                                                                                                07 Sep 2022
+                                                                                
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                14130 Kg
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                900Dos
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                0Dos
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                                                                                                
+                                                                                                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="
+                                                                            bg-warning">
+                                                                            <center>
+                                                                                <b style="color:black;">
+                                                                                    19</b>
+
+                                                                            </center>
+                                                                        </td>
+
+
+                                                                        
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                1.790.553,60
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        
+                                                                    </tr>
+                                                                                                                                        
+                                                                                                                                        <tr>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                2
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                DIGI/XPD/DO/22/09/0001
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                01 Sep 2022
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                08 Sep 2022
+                                                                            </center>
+                                                                        </td>
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                0
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                LENTERA EXPRESS BHUANA, PT
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KOTA SURABAYA
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KOTA YOGYAKARTA
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                162
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                126.72
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                S 8971 UH
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                NARKO
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                KARUNIA MANDIRI
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="
+                                                                            bg-warning">
+                                                                            <center>
+                                                                                <b style="color:black;"> DIBA-2208-000653
+                                                                                </b>
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                                                                                                
+                                                                                                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="
+                                                                            bg-warning">
+                                                                            <center>
+                                                                                <b style="color:black;">
+                                                                                    19</b>
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                                                                                                                
+                                                                                
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                20862 Kg
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                1300Dos
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                Dos
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                                                                                                
+                                                                                                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;"
+                                                                            class="
+                                                                            bg-warning">
+                                                                            <center>
+                                                                                <b style="color:black;">
+                                                                                    19</b>
+
+                                                                            </center>
+                                                                        </td>
+
+
+                                                                        
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+
+
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                -
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+                                                                                2.643.632,64
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        <td style="vertical-align:center;">
+                                                                            <center>
+
+                                                                            </center>
+                                                                        </td>
+                                                                        
+                                                                    </tr>
+                                                                                                                                                                                                        </tbody>
+                                                                
+                                                                    
+                                                                    
+                                                            
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="text-align: justify;">
+                                                            &nbsp;
+                                                        </td>
+
+                                                </table>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

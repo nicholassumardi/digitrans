@@ -1,0 +1,84 @@
+td.details-control {
+    cursor: pointer;
+}
+
+.form-control {
+    color: black !important;
+    font-weight: bold !important;
+}
+::-webkit-scrollbar {
+    width: 1vw;
+    /* THIS WILL RESET THE DEFAULT SCORLLBAR STYLING */
+}
+
+/* TO STYLE THE SCROLLBAR TRACK */
+::-webkit-scrollbar-track {
+    background-color: #ffffff;
+    /* THIS WILL SET THE COLOR OF THE SCROLLBAR TRACK */
+}
+
+/* TO STYLE THE SCROLLBAR THUMB */
+::-webkit-scrollbar-thumb {
+    background-color: #485cdc;
+    border: 0.3vw solid #ffffff;
+    border-radius: 5vw;
+}
+
+.notification {
+    position: relative;
+    text-align: right;
+  }
+  
+  .notification img {
+    padding: 10px 0;
+  }
+  
+  .notification-menu {
+    position: absolute;
+    top: 50px;
+    left: -350px;
+    background-color: #485cdc;
+    border: #e5e5e5;
+    padding: 2px;
+    list-style: none;
+    width: 500px;
+    display: none;
+    text-align: left;
+    height: 50vh !important;
+    overflow-y: auto;
+  }
+  
+  .notification-menu li {
+    background-color: #fff;
+    padding: 1px;
+    margin-bottom: 2px;
+  }
+  
+  .notification-menu .avatar {
+    padding: 2px 0;
+  }
+  
+  .notification-menu h3 {
+    font-size: 15px;
+    margin: 0 0 5px 0;
+    display: inline;
+  }
+  
+  .notification-menu p {
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -7px;
+    padding: 1px 6px;
+    border-radius: 100%;
+    background: red;
+    color: white;
+    pointer-events: none;
+  }
+
+  
+  
